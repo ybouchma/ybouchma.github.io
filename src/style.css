@@ -78,16 +78,13 @@ button { border: 0; color: inherit; background: none; cursor: pointer; }
 .signature h1 span { display: block; }
 .signature h1 span:first-child { transform: translateX(-9%) rotate(-6deg); }
 .signature h1 span:last-child { transform: translateX(2%) rotate(3deg); }
-.signature::after {
-  content: "";
+.swash {
   display: block;
   position: absolute;
   width: min(59%, 290px);
   height: 21px;
   left: 24%;
   top: calc(100% - 61px);
-  background: currentColor;
-  mask: url("/ink/swash.png") center / contain no-repeat;
   transform: rotate(-1.2deg);
 }
 
@@ -121,17 +118,16 @@ button { border: 0; color: inherit; background: none; cursor: pointer; }
 .resume-link { position: absolute; top: 10%; right: 5%; --turn: 11deg; }
 
 .doodle {
-  background: currentColor;
   display: block;
   width: var(--size, 52px);
   height: var(--height, 53px);
-  mask: var(--drawing) center / contain no-repeat;
+  overflow: visible;
 }
 
-.sprout { --drawing: url("/ink/sprout.png"); --height: 59px; }
-.paper { --drawing: url("/ink/paper.png"); --size: 46px; --height: 53px; }
-.code { --drawing: url("/ink/code.png"); --size: 42px; --height: 37px; }
-.letter { --drawing: url("/ink/letter.png"); --size: 44px; --height: 37px; }
+.sprout { --height: 59px; }
+.paper { --size: 46px; --height: 53px; }
+.code { --size: 42px; --height: 37px; }
+.letter { --size: 44px; --height: 37px; }
 .initials { height: 37px; font-size: 45px; line-height: .76; border-bottom: 1px solid currentColor; }
 
 .links {
@@ -235,7 +231,7 @@ body:has(dialog[open]) { overflow: hidden; }
 @media (max-width: 520px) {
   .drawing { min-height: 405px; aspect-ratio: auto; }
   .signature { top: 29%; }
-  .signature::after { top: calc(100% - 54px); }
+  .swash { top: calc(100% - 54px); }
   .links { inset-inline: 3%; }
   .resume-link { right: 1%; }
   .projects-link { left: 16%; }
@@ -245,7 +241,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .signature h1 { font-size: 60px; }
   .signature { top: 31%; }
   .signature p { margin-top: 27px; }
-  .signature::after { top: calc(100% - 50px); }
+  .swash { top: calc(100% - 50px); }
   .sketch-link { font-size: 24px; }
 }
 
