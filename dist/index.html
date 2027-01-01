@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fdfdfc">
+  <meta name="description" content="Youssef Bouchmama, AI engineer in Morocco. Projects in computer vision, software engineering, and cloud infrastructure.">
+  <title>Youssef Bouchmama</title>
+  <link rel="icon" type="image/png" href="./ink/sprout.png">
+  <link rel="preload" href="./fonts/reenie-beanie.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-DyfV-mIK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DIqzlIJO.css">
+</head>
+<body>
+  <main class="sheet">
+    <canvas class="sketch-canvas" id="sketch-canvas" aria-hidden="true" hidden></canvas>
+    <div class="drawing">
+      <button type="button" class="sketch-link projects-link" id="open-projects" aria-haspopup="dialog">
+        <span class="doodle sprout" aria-hidden="true"></span>
+        <span>Projects</span>
+      </button>
+      <a class="sketch-link resume-link" href="./youssef-bouchmama-resume.pdf">
+        <span class="doodle paper" aria-hidden="true"></span>
+        <span>Résumé</span>
+      </a>
+
+      <header class="signature">
+        <h1><span>Youssef</span><span>Bouchmama</span></h1>
+        <p>AI engineer in Morocco</p>
+      </header>
+
+      <nav class="links" aria-label="Social and contact">
+        <a class="sketch-link github-link" href="https://github.com/7h3Y055" aria-label="GitHub">
+          <span class="doodle code" aria-hidden="true"></span>
+          <span>GitHub</span>
+        </a>
+        <a class="sketch-link linkedin-link" href="https://www.linkedin.com/in/youssef-bouchmama" aria-label="LinkedIn">
+          <span class="initials" aria-hidden="true">in</span>
+          <span>LinkedIn</span>
+        </a>
+        <a class="sketch-link email-link" href="mailto:youssefbouchmama@hotmail.com">
+          <span class="doodle letter" aria-hidden="true"></span>
+          <span>Email</span>
+        </a>
+      </nav>
+    </div>
+    <div class="paper-controls">
+      <div class="sketch-tools" id="sketch-tools" role="group" aria-label="Drawing tools" hidden>
+        <p>Draw on the page, or plant a flower.</p>
+        <div class="sketch-actions">
+          <button type="button" id="plant-flower" aria-label="Plant a flower">plant</button>
+          <button type="button" id="undo-doodle" disabled>undo</button>
+          <button type="button" id="clear-doodles" disabled>clear</button>
+        </div>
+      </div>
+      <div class="paper-actions">
+        <button type="button" class="ink-button" id="toggle-doodle" aria-controls="sketch-tools" aria-expanded="false" hidden>doodle <span aria-hidden="true">✎</span></button>
+        <button type="button" class="ink-button" id="change-ink" aria-label="Change ink color">change ink <span aria-hidden="true">↻</span></button>
+      </div>
+    </div>
+    <p class="sr-only" role="status" id="ink-status"></p>
+    <p class="sr-only" role="status" id="sketch-status"></p>
+    <noscript><p class="noscript"><a href="https://github.com/7h3Y055">View projects on GitHub</a></p></noscript>
+  </main>
+
+  <dialog id="projects" aria-labelledby="project-title">
+    <div class="notebook">
+      <header class="notebook-header">
+        <h2 id="project-title">Projects</h2>
+        <form method="dialog">
+          <button type="submit" class="close" aria-label="Close projects" autofocus>×</button>
+        </form>
+      </header>
+      <ul class="featured" id="featured"></ul>
+    </div>
+  </dialog>
+</body>
+</html>
